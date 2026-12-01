@@ -1,0 +1,16 @@
+{
+  "nome": "meu-bot-video-staging",
+  "bundleId": "local.meu-bot-video.staging",
+  "canal": "staging",
+  "portaLocal": 8850,
+  "portaWsl": 2350,
+  "portaMcp": 7850,
+  "herdaDe": null,
+  "abreEm": "modulos",
+  "modulos": "meu-bot-video",
+  "addon": "meu-bot-video",
+  "releases": "diegofornalha/meu-bot-video-app",
+  "descricao": "meu-bot para criar vídeos cartoon de divulgação: você conta a ideia numa frase, o agente escreve a história, monta o vídeo e espera o seu OK em cada etapa.",
+  "paginaUnica": "modulos",
+  "soEsteMac": true
+}
