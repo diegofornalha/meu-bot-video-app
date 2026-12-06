@@ -12,5 +12,11 @@
   "releases": "diegofornalha/meu-bot-video-app",
   "descricao": "meu-bot para criar vídeos cartoon de divulgação: você conta a ideia numa frase, o agente escreve a história, monta o vídeo e espera o seu OK em cada etapa.",
   "paginaUnica": "modulos",
-  "soEsteMac": true
+  "soEsteMac": true,
+  "windows": true,
+  "estavel": {
+    "portaLocal": 8851,
+    "portaWsl": 2351,
+    "portaMcp": 7851
+  }
 }
